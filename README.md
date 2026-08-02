@@ -1,6 +1,6 @@
 # Restaurant Data Analysis
 
-This repository contains my Level 1 Data Analytics Internship project completed as part of the Cognifyz Technologies Internship.
+This repository contains my Task 1 Data Analytics Internship project completed as part of the Cognifyz Technologies Internship.
 
 ## Technologies Used
 - Python
